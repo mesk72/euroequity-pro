@@ -1,5 +1,5 @@
 ============================================================
-FORWARDALPHA DAILY US+CA LOAD — 2026-12-11
+FORWARDALPHA DAILY US+CA LOAD — 2026-12-12
 ============================================================
 
 [1/5] Caricamento universo US+CA...
